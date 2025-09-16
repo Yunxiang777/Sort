@@ -1,0 +1,29 @@
+using System;
+
+public class Program
+{
+    public static void Main()
+    {
+		// 建立一個大小為 10 的整數陣列
+        int[] numbers = new int[10];
+
+        // 用 for 迴圈填入 1~10
+        for (int i = 0; i < numbers.Length; i++)
+        {
+            numbers[i] = i + 1;
+        }
+		
+		// 前後交換
+		for (int i = 0; i < numbers.Length; i++)
+        {
+            numbers[i] = numbers.Length - i;
+        }
+
+        // 印出陣列內容
+        for (int i = 0; i < numbers.Length; i++)
+        {
+            Console.Write(numbers[i] + " ");
+        }
+
+    }
+}
