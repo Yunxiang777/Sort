@@ -1,0 +1,31 @@
+using System;
+
+public class Program
+{
+    public static void Main()
+    {
+		// 建立一個整數陣列
+        int[] numbers = { 9, 3, 6, 7, 8, 7, 12, 4 };
+
+		int temp;
+		int j = 1;
+		while (j <= numbers.Length) {
+			// for 迴圈遍歷陣列
+			for (int i = 0; i < numbers.Length-1; i++) // 注意大小寫 Length
+			{
+				if (numbers[i+1] > numbers[i]) {
+					temp = numbers[i];
+					numbers[i] = numbers[i+1];
+					numbers[i+1] = temp;
+				}
+			}
+			j++;
+		}
+		
+		// for 迴圈遍歷陣列
+        for (int i = 0; i < numbers.Length; i++) // 注意大小寫 Length
+        {
+            Console.WriteLine(numbers[i]); // 印出每個元素
+        }
+    }
+}
